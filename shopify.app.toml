@@ -1,0 +1,24 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "722e66c47808d041917d03dec1322b35"
+name = "mini-app"
+application_url = "https://nearest-nuts-stand-goes.trycloudflare.com"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products"
+
+[auth]
+redirect_urls = [ "https://nearest-nuts-stand-goes.trycloudflare.com/auth" ]
+
+[app_proxy]
+url = "https://nearest-nuts-stand-goes.trycloudflare.com"
+subpath = "timer"
+prefix = "apps"
